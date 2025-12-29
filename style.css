@@ -1,0 +1,103 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --green: #39FF14;
+    --bg: #0b0b0b;
+    --card: #121212;
+    --text-muted: #aaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: #fff;
+    height: 100vh;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+}
+
+.logo {
+    font-family: 'orbitron';
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 5px 8px;
+    border-radius: 10px;
+}
+
+.nav a:hover {
+    color: var(--green);
+    transition: .3s;
+    background-color: #37ff1413;
+
+}
+
+.btn-primary {
+    background: var(--green);
+    color: #000;
+    padding: .2rem 1.2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;   
+    border: 1px solid var(--green);
+    transition: .3s;
+
+}
+
+.btn-primary:hover{
+    color: var(--green);
+    background-color: transparent;
+    box-shadow: 0px 0px 11px 1px var(--green);     
+
+}
+
+
+/* HERO */
+
+.container{
+    background-color: rgba(211, 211, 211, 0.342);
+    max-width: 1200px;
+    min-width: 320px;
+    margin: auto;
+}
+
+.scn-home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 7% 0;
+}
+
+.scn-home-info p{
+
+}
+
+.scn-home-info h1{
+    font-size: 30px;
+}
